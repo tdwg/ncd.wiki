@@ -5,10 +5,10 @@ TDWG is currently considering reactivating the NCD Interest Group, which has bee
 #### Issues Under Discussion
 
 ##### Requirements / Goals for updating and ratifying NCD standard:  
-* Provide guidelines for referencing collections and specimens in both human readable and machine actionable forms [foundation for linked data; also related to Services Interest Group]  
-* Integrate registration of data providers and descriptions at the collection-level, including material that is not yet digitized
+* Resource discovery -- taxonomic and geographic representation, collecting/collector history, ancillary collections and data sets, such as tissues, field notes, measurements, inventories. [Relevant to linked data.]
+* Provide guidelines for referencing collections and specimens in both human readable and machine actionable forms [Relevant to linked data; also related to Services Interest Group]  
+* Integrate registration of data providers and descriptions at the collection-level, including material that is not yet digital
 * Estimating the scope of digitization work to be done; conversely summarizing what has been done
-* Resource discovery -- taxonomic and geographic representation, collecting/collector history, ancillary collections and data sets (tissues, field notes, measurements, inventories) [this related to linked data]
 * Data quality assessment [this is also related to linked data]  
 
 ##### Challenges:  
@@ -18,12 +18,12 @@ TDWG is currently considering reactivating the NCD Interest Group, which has bee
 * identifiers (updating TDWG GUID Applicability Statement)  
 
 ##### Stakeholders:  
+* Collection/Dataset managers/owners (SPNHC)  
 * Biodiversity information aggregators (GBIF, iDigBio, GRBio, GenBank, GGBN, etc.)  
-* Collection managers (SPNHC)  
 * Archivists  
 * Publishers and biodiversity literature markup specialists (e.g., Pensoft, PLAZI)  
-* Data set archivists (DataONE)  
 * Collection management software developers (Specify, Symbiota, EMu)
-* Informatics specialists (biodiversity information architects)  
+* Dataset archives (DataONE)  
+* Informatics specialists, information architects (TDWG)  
 
 
