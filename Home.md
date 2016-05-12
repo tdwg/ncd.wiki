@@ -21,7 +21,9 @@ TDWG is currently considering reactivating the NCD Interest Group, which has bee
 * Biodiversity information aggregators (GBIF, iDigBio, GRBio, GenBank, GGBN, etc.)  
 * Collection managers (SPNHC)  
 * Archivists  
-* Publishers (Pensoft, PLAZI)  
+* Publishers and biodiversity literature markup specialists (e.g., Pensoft, PLAZI)  
+* Data set archivists (DataONE)  
+* Collection management software developers (Specify, Symbiota, EMu)
 * Informatics specialists (biodiversity information architects)  
 
 
