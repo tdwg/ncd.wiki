@@ -20,7 +20,7 @@ TDWG is currently considering reactivating the NCD Interest Group, which has bee
 ##### Stakeholders:  
 * Collection/Dataset managers/owners (SPNHC)  
 * Biodiversity information aggregators (GBIF, iDigBio, GRBio, GenBank, GGBN, etc.)  
-* Archivists  
+* Archivists (e.g., Connecting Content project, which endeavored to connect field notes, specimens, and images)
 * Publishers and biodiversity literature markup specialists (e.g., Pensoft, PLAZI)  
 * Collection management software developers (Specify, Symbiota, EMu)
 * Dataset archives (DataONE)  
