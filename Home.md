@@ -5,10 +5,10 @@ TDWG is currently considering reactivating the NCD Interest Group, which has bee
 #### Issues Under Discussion
 
 ##### Functional Requirements for NCD (the revised standard could/should support these functions):  
-* Resource discovery -- taxonomic and geographic representation; collecting/collector history (expeditions?), ancillary collections and data sets, such as tissues, field notes, measurements, inventories. [Relevant to linked data.]
-* Provide guidelines for referencing collections and specimens in both human readable and machine actionable forms [Relevant to linked data; also related to Services Interest Group]  
-* Integrate registration of data providers with collection-level descriptions, including material that is not yet digital
-* Estimating the scope of digitization work to be done; conversely summarizing what has been done
+* Resource discovery -- taxonomic and geographic coverage; collecting/collector history (expeditions?); ancillary collections and data sets, such as tissues, field notes, measurements, inventories.  
+* Provide guidelines for referencing collections and specimens in both human readable and machine actionable forms [support linked data; also related to Services Interest Group]  
+* Integrate registration of data providers with collection-level descriptions, including material that is not yet digital  
+* Estimating the scope of digitization work to be done; conversely, summarize what has been digitized  
 * Data quality assessment [this is also related to linked data]  
 
 ##### Challenges:  
