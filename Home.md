@@ -25,5 +25,6 @@ TDWG is currently considering reactivating the NCD Interest Group, which has bee
 * Collection management software developers (Specify, Symbiota, EMu)
 * Dataset archives (DataONE)  
 * Informatics specialists, information architects (TDWG)  
+* Museum Directors and Administrators
 
 
