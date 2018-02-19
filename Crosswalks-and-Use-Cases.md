@@ -17,4 +17,4 @@ Open this [google doc: Field Museum Take on NCD](https://docs.google.com/documen
 ***
 
 ## Use Cases for NCD
-TDWG members also gathered use cases for NCD. If you have more, we ask that you share them here.
+IG members are gathering [use cases for NCD](https://github.com/tdwg/ncd/blob/master/crosswalks-related-docs/use-cases.md). If you have more, please add them to that file.
