@@ -1,12 +1,12 @@
 ### Reactivating the Natural Collections Descriptions (NCD) Interest Group  
 
-TDWG is currently considering reactivating the NCD Interest Group, which has been quiet since 2008 when the existing draft (v 0.90) was completed.  The first task is to consult with potential stakeholders (see below) and determine whether sufficient interest exists to update the existing draft and ratify it as a full TDWG standard.  If that answer is yes, we will appoint a new Interest Group Convener, assemble a core group of IG members, and develop a new charter.  If you have an interest in natural collections descriptions, please email the [TDWG secretariat](mailto:secretariat@tdwg.org).
+TDWG is in the process of reactivating the NCD Interest Group, which went quiet after the existing draft (v 0.90) was completed in 2008.  Potential stakeholders (see below) have determined that sufficient interest exists to update the existing draft and ratify it as a full TDWG standard.  Alex Thompson and Deb Paul (iDigBio) initially volunteered to be Interest Group (IG) Co-Conveners, and lead IG meetings at both the 2016 and 2017 TDWG annual conferences. Draft charters for both the reconvened IG and a Task Group are available for comment.  If you have an interest in natural collections descriptions, please email the [TDWG secretariat](mailto:secretariat@tdwg.org). Please note, Alex will be stepping down as a Co-Convener, so Deb is looking for someone else to compliment her expertise and help lead the IG.
 
 #### Issues Under Discussion
 
 ##### Functional Requirements for NCD (the revised standard could/should support these functions):  
 * Resource discovery -- taxonomic and geographic coverage; collecting/collector history (expeditions?); ancillary collections and data sets, such as tissues, field notes, measurements, inventories.  
-* Provide guidelines for referencing collections and specimens in both human readable and machine actionable forms [support linked data; also related to Services Interest Group]  
+* Provide guidelines for referencing (how to cite or refer to) collections and specimens in both human readable and machine actionable forms [support linked data; also related to Services Interest Group]  
 * Integrate registration of data providers with collection-level descriptions, including material that is not yet digital  
 * Estimating the scope of digitization work to be done; conversely, summarize what has been digitized  
 * Data quality assessment [this is also related to linked data]  
