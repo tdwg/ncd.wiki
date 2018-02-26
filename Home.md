@@ -16,10 +16,11 @@ TDWG is in the process of reactivating the NCD Interest Group, which went quiet 
   * applications that facilitate data capture and publishing  
   * portal that shows how data will appear and can be used  
 * identifiers (updating TDWG GUID Applicability Statement)  
+* overlap with other standards (e.g., Audubon Core)
 
 ##### Stakeholders:  
 * Collection/Dataset managers/owners (SPNHC)  
-* Biodiversity information aggregators (GBIF, iDigBio, GRBio, GenBank, GGBN, etc.)  
+* Biodiversity information aggregators (GBIF, iDigBio, GRBio, GenBank, GGBN, ALA, etc.)  
 * Archivists (e.g., Connecting Content project, which endeavored to connect field notes, specimens, and images)
 * Publishers and biodiversity literature markup specialists (e.g., Pensoft, PLAZI)  
 * Collection management software developers (Specify, Symbiota, EMu)
