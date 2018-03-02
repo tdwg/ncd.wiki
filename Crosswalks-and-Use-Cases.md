@@ -5,7 +5,7 @@ Initially, we are using a Google Spreadsheet as the collaboration platform for c
 
 #### NCD to Dublin Core
 * As [Google Sheet](https://docs.google.com/spreadsheets/d/1uUY1JlSV6QifdnZbkITrVJNf27bEZPJT_fSfYsAcvIY/edit?usp=sharing) - Anyone may edit and add comments
-* As [Excel file](ncd/crosswalks-related-docs/NCD-crosswalk-to-DublinCore__based-on-NCD-v0.34_DC-v1.1.xlsx) -- click the link, then press the download button
+* As [Excel file](https://github.com/tdwg/ncd/blob/master/crosswalks-related-docs/NCD-crosswalk-to-DublinCore__based-on-NCD-v0.34_DC-v1.1.xlsx) -- click the link, then press the download button
 
 #### NCD to Encoded Archival Descriptions (EAD)
 * As [Google Sheet](https://docs.google.com/spreadsheets/d/1CHBy-cGByO7uPYf6onMhuXSg1vPNvVyW2uPe6I6Mo0k/edit?usp=sharing) -- Anyone may edit and add comments 
