@@ -3,13 +3,17 @@ Since realizing the need for standards to more effectively share collections-lev
 
 Initially, we are using a Google Spreadsheet as the collaboration platform for crosswalks.  We will try to keep a snapshot of those documents deposited here, but the snapshots are not the master documents.
 
-#### [NCD to Encoded Archival Descriptions (EAD)](https://docs.google.com/spreadsheets/d/1CHBy-cGByO7uPYf6onMhuXSg1vPNvVyW2uPe6I6Mo0k/edit?usp=sharing)
-* Anyone may edit and add comments to this sheet. 
-* [Initial table in Excel](https://github.com/tdwg/ncd/blob/master/crosswalks-related-docs/NCD_EAD.xls)
+#### NCD to Dublin Core
+* As [Google Sheet](https://docs.google.com/spreadsheets/d/1uUY1JlSV6QifdnZbkITrVJNf27bEZPJT_fSfYsAcvIY/edit?usp=sharing) - Anyone may edit and add comments
+* As [Excel file](ncd/crosswalks-related-docs/NCD-crosswalk-to-DublinCore__based-on-NCD-v0.34_DC-v1.1.xlsx) -- click the link, then press the download button
 
-#### [Biodiversity Registry Datafield Crosswalk 21-Sep-2015](https://drive.google.com/open?id=1eBSnVQ1YHZxkERpdCEezw9BtfwyNbouJvCmOzzreKLk)
-* Anyone may edit and add comments to this sheet. 
-* [Initial table in Excel](https://github.com/tdwg/ncd/blob/master/crosswalks-related-docs/BiodiversityRegistryDatafieldCrosswalk_21Sep2015.xlsx)
+#### NCD to Encoded Archival Descriptions (EAD)
+* As [Google Sheet](https://docs.google.com/spreadsheets/d/1CHBy-cGByO7uPYf6onMhuXSg1vPNvVyW2uPe6I6Mo0k/edit?usp=sharing) -- Anyone may edit and add comments 
+* As [Excel file](https://github.com/tdwg/ncd/blob/master/crosswalks-related-docs/NCD_EAD.xls) -- click the link, then press the download button
+
+#### Biodiversity Registry Datafield Crosswalk 21-Sep-2015
+* [Google Sheet](https://drive.google.com/open?id=1eBSnVQ1YHZxkERpdCEezw9BtfwyNbouJvCmOzzreKLk) -- Anyone may edit and add comments 
+* As [Excel file](https://github.com/tdwg/ncd/blob/master/crosswalks-related-docs/BiodiversityRegistryDatafieldCrosswalk_21Sep2015.xlsx) -- click the link, then press the download button
 
 #### Field Museum (FM) Insights
 Open this [google doc: Field Museum Take on NCD](https://docs.google.com/document/d/1upx7URInghFCBhx5LnHJMAhOLA2Q6xuJAYIJI2uLXBA/edit?usp=sharing) to look at the FM's evaluation of NCD and current insights about the needs for a standard to share collections-level metadata. Also note their related presentation at TDWG 2017: [What's Missing from All the Portals](https://biss.pensoft.net/article/20236/) on the same topic. 
