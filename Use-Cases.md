@@ -80,3 +80,16 @@ GBIF is interested in understanding which collections hold currently indigitised
 ### Developing fundable digitisation proposals
 
 It will be much easier to plan and seek funding for digitisation projects for a single institution or a network of related collections if there is a clear public view of what they hold and what they have to offer as part of an integrated biodiversity knowledge resource.  This is an opportunity for collections to highlight what they have that is unique.
+
+## Field Museum of Natural History 
+
+### Undigitized Collections Statistics
+https://collections-dashboard.fieldmuseum.org
+The Collections Dashboard project is an attempt to automate the process of estimating undigitized backlog (both uncatalogued and catalogued) across institutions for the purpose of revealing hidden collections and estimating digitization effort.
+
+This use case will focus on the collection-level record structure that is required for calculating estimates of backlog, and comparing with digitized catalog record structure.  It also focuses on the need for standardized language and field structure for taxonomy and geography in collection-level records.
+
+### Documenting Institutional Collections Through Time
+The documentation of institutional collections and their changes through time has the goal of facilitating accurate attribution and collections-tracking.
+
+This use-case will focus on the representation of an institutional collection through time, involving additions & subtractions, name-changes, and nested relationships between collection elements.
