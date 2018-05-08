@@ -94,7 +94,7 @@ The documentation of institutional collections and their changes through time ha
 
 This use-case will focus on the representation of an institutional collection through time, involving additions & subtractions, name-changes, and nested relationships between collection elements.
 
-## fishfindR.net
+## Use Cases from [fishfindR](http://www.fishfindr.net)
 
 A website to explore data from institutional fish collections integrated in iDigBio, a data aggregator. Using iDigBio’s specimen data API, these data can be retrieved without involving collections staff, and the data can be used in near-real time to give the most accurate snapshot of current collection holdings as they are published. This prototype website provides a framework in which all digitized collections can be analyzed and compared using data from iDigBio’s API’s. 
 
@@ -112,4 +112,80 @@ fishfindR provides tools for collections staff to compare across and within coll
 
 ### Collections community empowerment
 
-Using the fishfindR website, it is now possible to explore and to communicate about every U.S. fish collection that is digitized and aggregated within iDigBio. The data from these analyses can be used to answer many questions related to biodiversity, conservation, behavior, and life history, and can in turn be given back to collections staff to aid in soliciting support. The goal of the fishfindR project is to give data back to collections and facilitate exploration of the data. With their data visible in an easy to analyze and approachable way collections staff will know how their data looks to end users and be empowered to make the necessary changes to better facilitate the needs of their stakeholders. 
+Using the fishfindR website, it is now possible to explore and to communicate about every U.S. fish collection that is digitized and aggregated within iDigBio. The data from these analyses can be used to answer many questions related to biodiversity, conservation, behavior, and life history, and can in turn be given back to collections staff to aid in soliciting support. The goal of the fishfindR project is to give data back to collections and facilitate exploration of the data. With their data visible in an easy to analyze and approachable way collections staff will know how their data looks to end users and be empowered to make the necessary changes to better facilitate the needs of their stakeholders.
+
+## Use Cases from Global Registry of Biodiversity Repositories [GRBio.org](http://www.grbio.org)
+
+This list from document dated 1-April-2012 and shared at the TDWG 2016 meeting of the NCD Interest Group.
+
+1. I’m in charge of a collection (or all collections) at a biorepository and I want to **create and/or update information** on my institution and component collections. This can include:
+* Institutional name and acronym
+* Collection name and code
+* Address and contact information
+* Domain name and websites
+* Webservices
+* Transfer of collections to new parent institutions
+* Characteristics of the institution and/or collection
+2. I’m looking for basic information about:
+* A particular museum/herbarium/other biorepository institution
+* particular collection within an institution
+based on:
+* Location: country, state, city
+* Institutional name
+* Institutional acronym
+* Domain name
+and I would like to receive information:
+* As a webpage I can browse
+* As a webservice response
+
+3. I’m doing a survey/study of biorepositories and I would like to get a data dump on all institutions and their collections that can be sorted by:
+* Location (country, city, state)
+* Institutional name
+* Institutional name
+* Domain name
+* Type of institution (public, private non-profit, private for-profit, museum, herbarium, etc.)
+* Type of collection preservation (dry/room temperature, liquid/room temperature, cryogenic)
+* Size of collection
+and I would like to receive information
+* As a spreadsheet
+* As a CSV file
+* As an SQL file
+* Including information that would allow me to create a map of biorepositories
+
+4. I found a reference to a specimen of interest
+* In a publication
+* In GBIF (through a taxonomic search, on a distribution map)
+* On GenBank or BOLD
+and I would like to receive its associated primary data and metadata.  How can I access this information:
+* As a webpage I can browse
+* As a webservice response
+
+5. I found a reference to a specimen of interest
+* In a publication
+* In GBIF (through a taxonomic search, on a distribution map)
+* On GenBank or BOLD
+and I would like to receive contact information about the collection manager so I can access it.  I would like the information:
+* As a webpage I can browse
+* As a webservice response
+
+6. I am writing a scientific article and I want to include references to particular specimens. How should I cite these specimens so that
+* The reader can get access to the specimen record
+  * As a website
+  * As a webservice response
+* The reader can get access to the specimen by contacting the collection manager
+* The institution can find the reference to their specimen in the literature if they are collecting impact data
+
+7. I’m submitting data records to GenBank, GBIF or another database and I want to make sure they are traceable back to their voucher specimens in biorepositories.  I want to be able to:
+* Submit a single specimen identifier and have it checked against the registry
+* Submit a file with multiple specimen identifiers and have them checked against the registry
+* Get a report that shows which specimen identifiers do not conform with confirmed records in the registry
+* Get suggestions from the registry for correcting the non-conforming records (‘Did you mean…’)
+
+8. I’m looking for a specimen in a collection that no longer exists.  I want to find out if it has been absorbed by another biorepository in which the specimen might be located.
+
+
+
+
+
+
+
